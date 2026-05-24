@@ -1,0 +1,16 @@
+{
+  "jobs": [
+    { "id": "j1", "title": "Frontend Engineer", "location": "Remote", "openings": 2 },
+    { "id": "j2", "title": "Backend Engineer", "location": "NYC", "openings": 1 },
+    { "id": "j3", "title": "Product Designer", "location": "SF", "openings": 1 }
+  ],
+  "candidates": [
+    { "id": "c1", "name": "Alice Johnson", "jobTitle": "Frontend Engineer", "score": 92, "status": "Interview", "notes": "Strong React skills" },
+    { "id": "c2", "name": "Bob Lee", "jobTitle": "Backend Engineer", "score": 78, "status": "Phone Screen", "notes": "Good systems knowledge" },
+    { "id": "c3", "name": "Carla Gomez", "jobTitle": "Product Designer", "score": 85, "status": "Offer", "notes": "Great portfolio" },
+    { "id": "c4", "name": "Daniel Kim", "jobTitle": "Frontend Engineer", "score": 67, "status": "Rejected", "notes": "Needs stronger CSS" },
+    { "id": "c5", "name": "Eva Zhang", "jobTitle": "Frontend Engineer", "score": 88, "status": "Interview", "notes": "Good JS fundamentals" },
+    { "id": "c6", "name": "Frank Moore", "jobTitle": "Backend Engineer", "score": 72, "status": "Phone Screen", "notes": "Solid DB knowledge" },
+    { "id": "c7", "name": "Grace Park", "jobTitle": "Product Designer", "score": 95, "status": "Offer", "notes": "Excellent UX instincts" }
+  ]
+}
